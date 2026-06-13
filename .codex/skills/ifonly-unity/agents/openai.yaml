@@ -1,0 +1,4 @@
+interface:
+  display_name: "IfOnly Unity"
+  short_description: "Unity 6 VN workflow for IfOnly"
+  default_prompt: "Use $ifonly-unity to implement the next IfOnly Unity narrative task."

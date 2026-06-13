@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d161364f39e6b624486c5582390e27f9, type: 3}
+  m_Name: b1_shipper_start
+  m_EditorClassIdentifier: Assembly-CSharp::IfOnly.Dialogue.DialogueNodeSO
+  nodeId: b1_shipper_start
+  nodeType: 0
+  backgroundId: bg_street_night
+  musicId: music_street_night
+  ambienceId: amb_street_night
+  showShipperRoutePopup: 1
+  shipperRouteNextNodeId: b1_shipper_meet_ngan
+  lines:
+  - speaker: 
+    text: Dem dau tien tren duong. Dien thoai rung voi ba don moi.
+    characterId: 
+    expression: 
+  choices: []
+  autoNextNodeId: 
+  endingTitle: 
+  endingBody: 

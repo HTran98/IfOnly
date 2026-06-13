@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d161364f39e6b624486c5582390e27f9, type: 3}
+  m_Name: b1_collapse_saved
+  m_EditorClassIdentifier: Assembly-CSharp::IfOnly.Dialogue.DialogueNodeSO
+  nodeId: b1_collapse_saved
+  nodeType: 0
+  backgroundId: bg_flower_shop_day
+  musicId: music_flower_shop
+  ambienceId: amb_flower_shop
+  showShipperRoutePopup: 0
+  shipperRouteNextNodeId: 
+  lines:
+  - speaker: Linh
+    text: Anh dung co xin loi vi da met.
+    characterId: linh
+    expression: concerned
+  - speaker: Minh
+    text: Anh khong biet minh co the goi ai.
+    characterId: minh
+    expression: tired
+  choices: []
+  autoNextNodeId: b1_ending_rise
+  endingTitle: 
+  endingBody: 

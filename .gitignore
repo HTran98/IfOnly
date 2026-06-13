@@ -1,0 +1,48 @@
+# Unity generated folders
+/Library/
+/Temp/
+/Obj/
+/Build/
+/Builds/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+
+# Unity generated files
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity crash and profiler data
+sysinfo.txt
+*.stackdump
+
+# IDE/editor files
+.vs/
+.vscode/
+.idea/
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local scratch/cache
+/tmp/
+
+# Keep project source, settings, docs, packages, and Codex project skill files versioned.
+!/Assets/
+!/Packages/
+!/ProjectSettings/
+!/Docs/
+!/.codex/

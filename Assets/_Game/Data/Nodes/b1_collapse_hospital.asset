@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d161364f39e6b624486c5582390e27f9, type: 3}
+  m_Name: b1_collapse_hospital
+  m_EditorClassIdentifier: Assembly-CSharp::IfOnly.Dialogue.DialogueNodeSO
+  nodeId: b1_collapse_hospital
+  nodeType: 0
+  backgroundId: bg_hospital
+  musicId: music_ending_hollow
+  ambienceId: amb_hospital
+  showShipperRoutePopup: 0
+  shipperRouteNextNodeId: 
+  lines:
+  - speaker: 
+    text: Minh tinh day trong phong benh nho. Dien thoai het pin. Khong co cuoc goi
+      nho.
+    characterId: 
+    expression: 
+  - speaker: Minh
+    text: Hoa ra im lang cung co tieng.
+    characterId: minh
+    expression: tired
+  choices: []
+  autoNextNodeId: b1_ending_alone
+  endingTitle: 
+  endingBody: 

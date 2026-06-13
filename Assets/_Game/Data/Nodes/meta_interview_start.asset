@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d161364f39e6b624486c5582390e27f9, type: 3}
+  m_Name: meta_interview_start
+  m_EditorClassIdentifier: Assembly-CSharp::IfOnly.Dialogue.DialogueNodeSO
+  nodeId: meta_interview_start
+  nodeType: 0
+  backgroundId: bg_interview_waiting_room
+  musicId: music_main_menu
+  ambienceId: 
+  showShipperRoutePopup: 0
+  shipperRouteNextNodeId: 
+  lines:
+  - speaker: 
+    text: Som hon muoi bay phut.
+    characterId: minh
+    expression: neutral
+  - speaker: 
+    text: Cung tot. It nhat khong co ly do de do loi cho ket xe.
+    characterId: minh
+    expression: neutral
+  - speaker: 
+    text: CV gui di nhieu den muc may dong gioi thieu nghe nhu cua nguoi khac.
+    characterId: minh
+    expression: neutral
+  - speaker: 
+    text: '"Chiu duoc ap luc."'
+    characterId: 
+    expression: 
+  - speaker: 
+    text: Minh viet cau do hoi de.
+    characterId: minh
+    expression: tired
+  - speaker: 
+    text: 'Me nhan tu sang: "Cu binh tinh."'
+    characterId: 
+    expression: 
+  - speaker: 
+    text: Minh chua tra loi. Khong phai vi ban.
+    characterId: minh
+    expression: tired
+  - speaker: Le tan
+    text: Anh Minh?
+    characterId: 
+    expression: 
+  - speaker: Minh
+    text: Vang.
+    characterId: minh
+    expression: neutral
+  - speaker: Le tan
+    text: Ben trong moi anh.
+    characterId: 
+    expression: 
+  - speaker: 
+    text: Co nhung canh cua nhin binh thuong thoi.
+    characterId: minh
+    expression: neutral
+  - speaker: 
+    text: Chi la sau khi buoc qua, minh phai chon mot doi khac.
+    characterId: minh
+    expression: neutral
+  choices: []
+  autoNextNodeId: meta_interview_choice
+  endingTitle: 
+  endingBody: 

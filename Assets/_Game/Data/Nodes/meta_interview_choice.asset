@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d161364f39e6b624486c5582390e27f9, type: 3}
+  m_Name: meta_interview_choice
+  m_EditorClassIdentifier: Assembly-CSharp::IfOnly.Dialogue.DialogueNodeSO
+  nodeId: meta_interview_choice
+  nodeType: 1
+  backgroundId: bg_interview_room_pov
+  musicId: music_main_menu
+  ambienceId: 
+  showShipperRoutePopup: 0
+  shipperRouteNextNodeId: 
+  lines:
+  - speaker: Nguoi phong van
+    text: Ho so cua em kha on.
+    characterId: 
+    expression: 
+  - speaker: Nguoi phong van
+    text: Ben anh co hai huong muon trao doi truoc khi chot.
+    characterId: 
+    expression: 
+  - speaker: Nguoi phong van
+    text: Mot ben la startup. Luong cao hon, toc do nhanh hon.
+    characterId: 
+    expression: 
+  - speaker: Nguoi phong van
+    text: Mot ben la cong ty on dinh. It hao nhoang hon, nhung nhip lam viec de tho
+      hon.
+    characterId: 
+    expression: 
+  - speaker: 
+    text: Luong cao hon. Minh nghi den tien nha, tien gui ve, va cai tin nhan chua
+      tra loi cua me.
+    characterId: 
+    expression: 
+  - speaker: 
+    text: On dinh hon. Minh nghi den mot buoi toi ve nha luc troi con sang.
+    characterId: 
+    expression: 
+  - speaker: 
+    text: Mot ben nghe nhu co hoi. Mot ben nghe nhu duong lui.
+    characterId: 
+    expression: 
+  - speaker: Nguoi phong van
+    text: Em muon mot cong viec nhu the nao?
+    characterId: 
+    expression: 
+  - speaker: 
+    text: Minh nhin hai tap ho so tren ban.
+    characterId: 
+    expression: 
+  - speaker: 
+    text: Chon cai nao cung co ly. Va cung co thu minh se phai bo lai.
+    characterId: 
+    expression: 
+  choices:
+  - text: Nhan offer startup luong cao
+    nextNodeId: b1_intro
+    conditions: []
+    effects:
+    - kind: 0
+      statType: 1
+      amount: 5
+      boolValue: 1
+    - kind: 0
+      statType: 0
+      amount: -5
+      boolValue: 1
+  - text: Chon cong ty on dinh
+    nextNodeId: b1_intro
+    conditions:
+    - kind: 0
+      statType: 3
+      comparison: 0
+      value: 999
+    effects: []
+  autoNextNodeId: 
+  endingTitle: 
+  endingBody: 
